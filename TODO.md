@@ -1,0 +1,3 @@
+- [x] Replace all content in src/index.css with `@import "tailwindcss";`
+- [ ] Delete tailwind.config.js
+- [ ] Restart the Vite dev server with `npm run dev`
